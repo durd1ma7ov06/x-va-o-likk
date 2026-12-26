@@ -1,0 +1,41 @@
+{
+  "name": "x-va-o-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.ts",
+    "local": "vite build && node --env-file-if-exists=.env server/index.ts",
+    "check": "tsc --noEmit",
+    "art": "node tools/art.ts",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@grammyjs/runner": "^2.0.3",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "grammy": "^1.48.1",
+    "pg": "^8.23.1",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/onest": "^6.0.0",
+    "@fontsource/balsamiq-sans": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "socket.io-client": "^4.8.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

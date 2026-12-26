@@ -1,0 +1,18 @@
+.mark { display: block; fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 13; overflow: visible; }
+.mark.w { stroke: var(--x); } .mark.b { stroke: var(--o); }
+.rules, .strike { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-linecap: round; pointer-events: none; overflow: visible; }
+.rules { stroke: var(--ink); stroke-width: 5.500; } .strike { stroke: var(--ink); stroke-width: 7; z-index: 2; }
+.doodle { position: relative; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); width: 132px; aspect-ratio: 1; flex: none; rotate: 4deg; }
+.doodle span { display: grid; place-items: center; min-width: 0; min-height: 0; } .doodle .mark { width: 72%; }
+.sheet { position: relative; } .sheet h1 { font-size: 1.75rem; line-height: 1.15; overflow-wrap: anywhere; }
+/* Daftar hoshiyasi */
+.sheet::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--margin); }
+.hero .sheet-in { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 26px 18px 26px; }
+.hero-t { min-width: 0; } .greet { color: var(--o-text); font-weight: 600; margin-top: 8px; }
+.steps { display: flex; margin-bottom: 18px; } .steps span { width: 40px; height: 40px; display: grid; place-items: center; border: 2px solid var(--ink); background: var(--card); } .steps span + span { border-left: 0; } .steps span:first-child { border-radius: 9px 0 0 7px; } .steps span:last-child { border-radius: 0 7px 9px 0; }
+.steps .mark { width: 26px; } .steps .now { background: var(--cta); } :root[data-theme=dark] .steps .now .mark { stroke: var(--on-cta); }
+.won { border: 2px solid var(--ink); border-radius: var(--r); background: var(--card); overflow: hidden; } .won::after { content: none; } .won .sheet-in { padding: 18px 14px 0; text-align: center; } .won h2 { font-family: var(--display); font-size: 1.45rem; margin-bottom: 18px; }
+.stand { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; justify-content: center; }
+.stand li { flex: 1 1 0; max-width: 150px; min-width: 0; display: flex; flex-direction: column; align-items: center; } .stand b { font-size: .95rem; line-height: 1.2; padding: 0 4px; overflow-wrap: anywhere; } .stand .s1 b { font-size: 1.12rem; } .stand small { color: var(--soft); margin: 3px 0 8px; }
+.stand li > span { width: 100%; display: grid; place-items: center; font: 700 1.8rem/1 var(--display); color: #18224f; border: 2px solid var(--ink); border-bottom: 0; }
+.stand .s1 > span { height: 112px; font-size: 2.8rem; background: #ffd92e; border-radius: 10px 8px 0 0; } .stand .s2 > span { height: 78px; background: #a9bdff; border-right: 0; border-radius: 9px 0 0 0; } .stand .s3 > span { height: 52px; background: #ffb0cd; border-left: 0; border-radius: 0 9px 0 0; }

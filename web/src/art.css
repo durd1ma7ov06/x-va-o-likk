@@ -1,0 +1,10 @@
+html, body { margin: 0; overflow: hidden; }
+.page { position: relative; width: 1280px; height: 720px; overflow: hidden; background: linear-gradient(#cfdbfa 2px, transparent 2px) 0 18px / 40px 40px, linear-gradient(90deg, #cfdbfa 2px, transparent 2px) 18px 0 / 40px 40px, #fbfcff; }
+/* Daftar hoshiyasi */
+.page::before { content: ''; position: absolute; top: 0; bottom: 0; left: 56px; width: 4px; background: #ff9dbd; }
+.at { position: absolute; display: block; } .at > .doodle { width: 100%; rotate: none; }
+.step { display: grid; place-items: center; border: 7px solid #18224f; border-bottom-width: 7px; border-radius: 16px 12px 0 0; font: 700 92px/1 var(--display); color: #18224f; }
+/* Profil rasmi kvadrat, Telegram uni doira qilib kesadi: hammasi markazda turadi. */
+.art-avatar { margin-left: -280px; background: radial-gradient(circle at 50% 42%, #4a6bff, #2747d1 48%, #16299a); }
+.sheet1, .sheet2, .sheet3 { left: 390px; top: 110px; width: 500px; height: 500px; border: 7px solid #18224f; border-radius: 38px 28px 42px 26px / 28px 42px 26px 38px; }
+.sheet1 { rotate: -4deg; background: linear-gradient(#d5e0fc 2px, transparent 2px) 0 20px / 41px 41px, linear-gradient(90deg, #d5e0fc 2px, transparent 2px) 20px 0 / 41px 41px, #fff; } .sheet2 { rotate: 5deg; background: #ffd92e; } .sheet3 { rotate: 13deg; background: #ff79aa; }

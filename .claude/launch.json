@@ -1,0 +1,1 @@
+{ "version": "0.0.1", "configurations": [{ "name": "sinov", "runtimeExecutable": "node", "runtimeArgs": ["--env-file=tests/preview.env", "server/index.ts"], "port": 3101 }] }
